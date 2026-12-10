@@ -1,10 +1,18 @@
-# VanThanBK · Add-ins for Autodesk Fusion (Fusion 360)
+# VanThanBK · Steel frame, sheet metal, pipe & assembly add-ins for Fusion 360
 
-Fabrication, assembly, measurement and backup add-ins for **Autodesk Fusion (Fusion 360)**, on **Windows and macOS**. VanThanBK is an independent developer in Vietnam.
+Structural frames, tube folding, tab and slot joints, weld beads, frame analysis, base plates, stock-bar planning, pipe routing, CNC bend data, press-brake bend sheets, bolted-joint holes through linked parts, local backups of your cloud designs and a free measuring tool — focused Fusion workflows with the model context and downstream output the job actually needs.
 
-- More than **200 paying Fusion users** (December 2026)
-- **5.0 / 5** from 8 reviews on the [Autodesk App Store](https://marketplace.autodesk.com/publisher-profile/d32a790a-4c28-4865-afc3-c45d1da49804)
-- Website and user guides: **[vanthanbk.com](https://vanthanbk.com/)** · Videos: [YouTube](https://www.youtube.com/@vanthan24)
+For **Autodesk Fusion (Fusion 360)** on **Windows and macOS**. VanThanBK is an independent developer in Vietnam.
+
+⭐⭐⭐⭐⭐ **5.0 / 5** from [8 Autodesk App Store reviews](https://vanthanbk.com/#reviews) · **200+ paying Fusion users** (December 2026)
+
+[Autodesk App Store Publisher (5 published add-ins)](https://marketplace.autodesk.com/publisher-profile/d32a790a-4c28-4865-afc3-c45d1da49804)
+
+| **7 add-ins** | **3,997+** | **Rebuildable** |
+| --- | --- | --- |
+| fabrication, assembly, backup | profile, pipe & tube sizes | edit after creation, everything follows |
+
+Website and user guides: **[vanthanbk.com](https://vanthanbk.com/)** · Videos: [YouTube](https://www.youtube.com/@vanthan24)
 
 ## The add-ins
 
