@@ -6,7 +6,7 @@ For **Autodesk Fusion (Fusion 360)** on **Windows and macOS**. VanThanBK is an i
 
 ⭐⭐⭐⭐⭐ **5.0 / 5** from [8 Autodesk App Store reviews](https://vanthanbk.com/#reviews) · **200+ paying Fusion users** (December 2026)
 
-[Autodesk App Store Publisher (5 published add-ins)](https://marketplace.autodesk.com/publisher-profile/d32a790a-4c28-4865-afc3-c45d1da49804)
+[Autodesk App Store Publisher (6 published add-ins)](https://marketplace.autodesk.com/publisher-profile/d32a790a-4c28-4865-afc3-c45d1da49804)
 
 | **7 add-ins** | **3,997+** | **Rebuildable** |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Everything in Steel Frame & Weldments, plus:
 ### [Tube & Pipe Routing](https://vanthanbk.com/company/tube-pipe-routing/)
 Pipe routing in Fusion: editable pipework from sketches or XYZ / LRA tables, fittings, valves with mating flanges and pipe supports, bend data (LRA / YBC), cut lists, notch templates and a revisioned fabrication package.
 - 851 stock sizes in 44 families
-- Sold by card on its [product page](https://vanthanbk.com/company/tube-pipe-routing/) · [User guide](https://vanthanbk.com/docs/tube-pipe-routing/)
+- Autodesk App Store: [Windows](https://marketplace.autodesk.com/apps/ff37e553-069b-4c3d-a9ae-67929358e6d2) · [macOS](https://marketplace.autodesk.com/apps/82f7026f-cc9f-4e62-8aad-f3f5aeaba3cb) · [User guide](https://vanthanbk.com/docs/tube-pipe-routing/)
 
 ### [Sheet Metal & Press Brake](https://vanthanbk.com/company/sheet-metal-press-brake/)
 Plans Fusion sheet-metal parts for the press brake: bend order (bend sequence), back-gauge X and handling for every hit, punch and die stations from your sectioned tools, tool, force, section and 3D collision checks, and a bend sheet PDF, bend-program CSV and layered flat DXF. Bend rules from your own dies and test bends, forming tools checked against the tool makers' limits, and Tab and Slot.
